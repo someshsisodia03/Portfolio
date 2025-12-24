@@ -127,8 +127,7 @@ I am a **Computer Science and Engineering (CSE)** student with a strong interest
 
 ## 📬 Contact
 
-📧 Email: **someshsisodia18@gmail.com**  
-📱 Phone: **+91 7906003636**
+📧 Email: **someshsisodia6@gmail.com**  
 
 ---
 
