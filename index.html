@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Final-year Computer Science Engineering student passionate about building reliable and scalable software. Explore my projects, skills, and experience.">
+    <title>Somesh Sisodia | Computer Science Engineering Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script>
+        // Set dark theme as default
+        document.documentElement.setAttribute('data-theme', 'dark');
+    </script>
+</head>
+
+<body>
+
+    <!-- Particle Background Canvas -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">SS</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero / Landing Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    Open for Work
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="highlight">Somesh Sisodia</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Final-year Computer Science student passionate about building reliable and scalable software.
+                </p>
+                <p class="hero-description">
+                    I specialize in full-stack development, data structures & algorithms, and have hands-on exposure to
+                    cybersecurity.
+                    I enjoy solving complex problems and building systems that make an impact.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="https://drive.google.com/file/d/1XgsUUxnYt2cmx8PDFShIx7za2OO2cCX8/view?usp=sharing"
+                        target="_blank" class="btn btn-secondary">Resume</a>
+                    <a href="https://github.com/someshsisodia03" target="_blank" class="btn btn-secondary">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p>
+                    I'm a 4th-year Computer Science Engineering student who loves tackling challenging technical
+                    problems.
+                    My journey started with competitive programming, solving over 1500+ DSA problems, and has evolved
+                    into building
+                    full-stack applications and exploring cybersecurity concepts.
+                </p>
+                <p>
+                    I'm particularly drawn to problems that require both algorithmic thinking and system design. Whether
+                    it's
+                    optimizing a detection model, building scalable web platforms, or implementing secure banking
+                    systems,
+                    I focus on writing clean, efficient, and maintainable code.
+                </p>
+                <p>
+                    Currently preparing for software engineering and full-stack development roles where I can contribute
+                    to
+                    building meaningful products while continuously learning and growing.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+
+                <!-- Programming -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Programming</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Web Development</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Bootstrap</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+
+                <!-- CS Fundamentals -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">CS Fundamentals</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Data Structures & Algorithms</span>
+                        <span class="skill-tag">OOPS</span>
+                        <span class="skill-tag">DBMS</span>
+                        <span class="skill-tag">Operating Systems</span>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Hoppscotch</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+
+            <div class="projects-grid">
+
+                <!-- Project 1: YOLOv8 -->
+                <div class="project-card">
+                    <div class="project-tag">Computer Vision</div>
+                    <h3 class="project-title">YOLOv8 Drone Object Detection System</h3>
+                    <p class="project-description">
+                        Real-time drone detection system using a custom dataset with YOLOv8 architecture.
+                        Implemented an integrated alert mechanism for security monitoring.
+                    </p>
+                    <div class="project-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Custom dataset creation and annotation for drone detection</li>
+                            <li>Real-time object detection with optimized inference speed</li>
+                            <li>Alert system integration for security monitoring</li>
+                            <li>Model accuracy improvements through hyperparameter tuning</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>YOLOv8</span>
+                        <span>OpenCV</span>
+                        <span>PyTorch</span>
+                    </div>
+                    <div class="project-learnings">
+                        <strong>What I learned:</strong> Dataset preparation, model training optimization,
+                        real-time computer vision implementation, and performance tuning.
+                    </div>
+                </div>
+
+                <!-- Project 2: WanderLust -->
+                <div class="project-card">
+                    <div class="project-tag">Full-Stack Development</div>
+                    <h3 class="project-title">WanderLust – Travel Website</h3>
+                    <p class="project-description">
+                        A full-stack travel platform allowing users to browse, search, and review travel destinations.
+                        Includes complete CRUD operations with authentication and authorization.
+                    </p>
+                    <div class="project-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>User authentication and role-based authorization</li>
+                            <li>Full CRUD functionality for travel listings</li>
+                            <li>Search and filter system for destinations</li>
+                            <li>Review and rating system with user validation</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>MongoDB</span>
+                        <span>EJS</span>
+                        <span>Bootstrap</span>
+                    </div>
+                    <div class="project-learnings">
+                        <strong>What I learned:</strong> RESTful API design, database modeling, session management,
+                        middleware implementation, and deployment on cloud platforms.
+                    </div>
+                </div>
+
+                <!-- Project 3: Bank Management -->
+                <div class="project-card">
+                    <div class="project-tag">Systems Programming</div>
+                    <h3 class="project-title">Bank Management System</h3>
+                    <p class="project-description">
+                        Console-based banking system built in C++ demonstrating core OOP principles and secure
+                        file handling for persistent data storage.
+                    </p>
+                    <div class="project-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li>Account creation, modification, and deletion</li>
+                            <li>Transaction processing (deposits, withdrawals)</li>
+                            <li>File-based persistent storage system</li>
+                            <li>Clean OOP design with encapsulation and inheritance</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech">
+                        <span>C++</span>
+                        <span>OOP</span>
+                        <span>File I/O</span>
+                    </div>
+                    <div class="project-learnings">
+                        <strong>What I learned:</strong> Object-oriented design patterns, memory management,
+                        file handling, and building maintainable C++ applications.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <h2 class="section-title">Experience & Internships</h2>
+
+            <div class="timeline">
+
+                <!-- Experience 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">AEH Intern</h3>
+                        <p class="timeline-company">Accenture</p>
+                        <p class="timeline-period">Internship Program</p>
+                        <ul class="timeline-points">
+                            <li>Gained exposure to cybersecurity frameworks including MITRE ATT&CK and OWASP Top 10</li>
+                            <li>Learned SIEM concepts and worked with Microsoft Sentinel for threat detection</li>
+                            <li>Developed understanding of security vulnerabilities and mitigation strategies</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Web Developer</h3>
+                        <p class="timeline-company">TPO Website Development</p>
+                        <p class="timeline-period">College Project</p>
+                        <ul class="timeline-points">
+                            <li>Developed features for the Training and Placement Office website</li>
+                            <li>Implemented search and filter functionality for student and company data</li>
+                            <li>Performed regular maintenance and bug fixes to ensure smooth operations</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements</h2>
+
+            <div class="achievements-grid">
+
+                <!-- DSA Problems -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">💻</div>
+                    <div class="achievement-number">1500+</div>
+                    <div class="achievement-label">DSA Problems Solved</div>
+                    <p class="achievement-detail">Across competitive programming platforms</p>
+                </div>
+
+                <!-- LeetCode -->
+                <a href="https://leetcode.com/u/somesh_sisodia/" target="_blank"
+                    class="achievement-card achievement-link">
+                    <div class="achievement-icon">🔗</div>
+                    <div class="achievement-platform">LeetCode</div>
+                    <div class="achievement-rating">Max Rating: 1796</div>
+                    <p class="achievement-detail">Consistent problem-solving performance</p>
+                </a>
+
+                <!-- Codeforces -->
+                <a href="https://codeforces.com/profile/Somesh_Sisodia" target="_blank"
+                    class="achievement-card achievement-link">
+                    <div class="achievement-icon">🏆</div>
+                    <div class="achievement-platform">Codeforces</div>
+                    <div class="achievement-rating">Max Rating: 1421 (Specialist)</div>
+                    <p class="achievement-detail">Active competitive programmer</p>
+                </a>
+
+                <!-- CodeChef -->
+                <a href="https://www.codechef.com/users/somesh_sisodia" target="_blank"
+                    class="achievement-card achievement-link">
+                    <div class="achievement-icon">⚡</div>
+                    <div class="achievement-platform">CodeChef</div>
+                    <div class="achievement-rating">Max Rating: 1598</div>
+                    <p class="achievement-detail">Regular contest participant</p>
+                </a>
+
+                <!-- CGPA -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">🎓</div>
+                    <div class="achievement-number">8.62</div>
+                    <div class="achievement-label">CGPA</div>
+                    <p class="achievement-detail">B.Tech Computer Science Engineering</p>
+                </div>
+
+                <!-- Class 12th -->
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏅</div>
+                    <div class="achievement-number">97.6%</div>
+                    <div class="achievement-label">Class XII (CBSE)</div>
+                    <p class="achievement-detail">Batch Topper - Academic Excellence</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-description">
+                Open to software engineering and full-stack development roles. Let's connect!
+            </p>
+
+            <div class="contact-links">
+                <a href="mailto:someshsisodia18@gmail.com" class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-info">
+                        <h4>Email</h4>
+                        <p>someshsisodia18@gmail.com</p>
+                    </div>
+                </a>
+
+                <a href="https://linkedin.com/in/someshsisodia" target="_blank" class="contact-card">
+                    <div class="contact-icon">💼</div>
+                    <div class="contact-info">
+                        <h4>LinkedIn</h4>
+                        <p>linkedin.com/in/someshsisodia</p>
+                    </div>
+                </a>
+
+                <a href="https://github.com/someshsisodia03" target="_blank" class="contact-card">
+                    <div class="contact-icon">🔗</div>
+                    <div class="contact-info">
+                        <h4>GitHub</h4>
+                        <p>github.com/someshsisodia03</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="resume-download">
+                <a href="https://drive.google.com/file/d/1XgsUUxnYt2cmx8PDFShIx7za2OO2cCX8/view?usp=sharing"
+                    target="_blank" class="btn btn-primary">Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Somesh Sisodia. Open to software engineering and full-stack roles.</p>
+            <div class="footer-links">
+                <a href="https://github.com/someshsisodia03" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/someshsisodia" target="_blank">LinkedIn</a>
+                <a href="mailto:someshsisodia18@gmail.com">Email</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
